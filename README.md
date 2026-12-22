@@ -4,6 +4,12 @@ A growing knowledge and project library covering drone technology, UAV engineeri
 
 I am an Aerospace Engineer and DGCA-certified Remote Pilot Instructor. This repository brings together educational material, technical notes, project documentation and research interests.
 
+## Professional Portfolio
+
+Visit my live professional website: [Sri Satya Aswani Gadi – Aerospace Engineer](https://sri-satya-aswani-gadi.netlify.app/)
+
+Website source repository: [ashu-aerospace-portfolio](https://github.com/ashu-drone-education-research/ashu-aerospace-portfolio)
+
 ## Explore this repository
 
 | Section | What you'll find |
